@@ -37,7 +37,7 @@ The platform is designed with a premium, responsive dark mode theme and incorpor
 ### One-command setup
 
 ```bash
-git clone https://github.com/RamaKrishnasadisha/Agentic-AI-Platform.git
+git clone https://github.com/Althaf914/Agentic-AI-Platform.git
 cd agentforge-ai
 make setup
 ```
